@@ -11,8 +11,9 @@
 3. Modos de operación: Manual vs Agente
 4. Uso de Cursor Rules
 5. Uso de @Web para búsquedas online
-6. Roles y expectativas del desarrollador
-7. Buenas prácticas de iteración
+6. Uso de imágenes como contexto
+7. Roles y expectativas del desarrollador
+8. Buenas prácticas de iteración
 
 ---
 
@@ -181,10 +182,26 @@ Cursor ofrece tres modos principales según el nivel de autonomía que necesites
 
 🔗 Más info en: [https://docs.cursor.com/context/web](https://docs.cursor.com/context/@-symbols/@-web)
 
+
 ---
 
 
-## 6 – Rol del desarrollador frente al agente
+## 6 – Uso de imágenes como contexto 🖼️
+
+> Cursor permite incluir imágenes en la conversación para enriquecer el contexto cuando trabajás con modelos multimodales.
+
+* Podés arrastrar y soltar una imagen directamente en el chat o utilizar la opción de adjuntar.
+* Esto es útil para:
+
+  * Compartir un diagrama de arquitectura, flujo o layout visual.
+  * Explicar un error a partir de una captura de pantalla.
+  * Dar ejemplos visuales de UI/UX, código impreso o resultados esperados.
+* El modelo va a interpretar la imagen junto al resto del contexto textual para responder mejor.
+
+---
+
+
+## 7 – Rol del desarrollador frente al agente
 
 * Ser guía: el agente necesita instrucciones.
 * Validar cada paso antes de avanzar.
@@ -194,7 +211,7 @@ Cursor ofrece tres modos principales según el nivel de autonomía que necesites
 ---
 
 
-## 7 – Buenas prácticas de iteración
+## 8 – Buenas prácticas de iteración
 
 * Usar commits pequeños y testeables.
 * Agregar comentarios si se rechaza una sugerencia del agente.
