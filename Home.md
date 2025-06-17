@@ -34,13 +34,6 @@
 * Formular qué se quiere lograr con claridad: nueva feature, fix, refactor.
 * Es ideal que esto ya venga de un ticket o planning claro.
 
-## 2 – Flujo metodológico recomendado
-
-### 1. **Definir el objetivo funcional**
-
-* Formular qué se quiere lograr con claridad: nueva feature, fix, refactor.
-* Es ideal que esto ya venga de un ticket o planning claro.
-
 ### 2. **Brainstorming con LLM**
 
 * Usar un modelo tipo Gemini / ChatGPT para refinar la solución técnica antes de abrir Cursor.
