@@ -18,7 +18,7 @@
 
 ## 1 – Enfoque general y filosofía de uso
 
-* Cursor (o cualquier agente de código) **no es una caja mágica**, sino un asistente que razona a partir del contexto que le damos.
+* Cursor (o cualquier agente de código) es un asistente que razona a partir del contexto que le damos.
 * Pensalo como un nuevo miembro del equipo: si querés que resuelva algo correctamente, necesitás explicarle **qué querés lograr, por qué, cómo te gustaría que lo implemente** y darle **referencias claras**.
 * Cuanto más específico y detallado seas en el objetivo, los pasos deseados y las referencias técnicas (archivos, estilos, convenciones), **mejor va a responder** el agente.
 * No des nada por sentado: todo lo que no esté explícito, el agente lo va a inventar o deducir… a veces bien, y a veces no.
