@@ -24,6 +24,9 @@
 * No des nada por sentado: todo lo que no esté explícito, el agente lo va a inventar o deducir… a veces bien, y a veces no.
 * La clave es usarlo como parte del flujo, no para reemplazar el juicio técnico, sino para potenciarlo con velocidad y repetibilidad.
 
+---
+
+
 ## 2 – Flujo metodológico recomendado
 
 ### 1. **Definir el objetivo funcional**
@@ -85,27 +88,37 @@
 
 * Repetir el ciclo: indicar, validar, commit.
 
+---
+
+
+## 3 – Modos de operación en Cursor 🧭
+
+Cursor ofrece tres modos principales según el nivel de autonomía que necesites:
+
+
+### 🤖 Modo Agente (Agent)
+
+* **Autónomo**: explora, planifica y edita el código por su cuenta.
+* Usa herramientas como búsqueda web, terminal, edición multiarchivo.
+* Ideal para tareas complejas o repetitivas.
+* Cuanto más claro sea tu pedido, mejores serán los resultados.
+
+### 🧰 Modo Manual
+
+* **Preciso y controlado**: actúa solo sobre los archivos que indicás.
+* No explora ni toma decisiones propias.
+* Ideal cuando sabés exactamente qué querés hacer y dónde.
+
+### 🔎 Modo Ask
+
+* **Solo lectura**: responde preguntas, explica código, busca funciones.
+* No modifica nada.
+* Ideal para investigar, entender o planificar antes de editar.
+
+> ✅ Sugerencia: empezá con Manual si no confiás aún en el agente o el dominio. Usá Agente para avanzar más rápido cuando tengas objetivos claros. Ask es útil para explorar sin riesgo.
 
 ---
 
-## 3 – Modos de operación: Manual vs Agente
-
-### 🔧 Modo Manual
-
-* Recomendado para tareas sensibles o proyectos que estás aprendiendo.
-* Validá cada cambio con diff antes de aplicar.
-
-### ⚖️ Modo Agente
-
-* Para tareas repetitivas, automáticas o donde tenés confianza.
-* Recomendado si:
-
-  * La tarea está bien definida.
-  * Ya entendés cómo opera el agente.
-
-> **Regla general**: usá el modo manual hasta que tengas confianza plena en el dominio y comportamiento del agente.
-
----
 
 ## 4 – Uso de Cursor Rules 📜
 
@@ -147,6 +160,7 @@
 
 ---
 
+
 ## 5 – Uso de @Web para búsquedas online 🌐
 
 > Cursor puede buscar en internet por vos, para encontrar información actualizada o documentación relevante.
@@ -176,6 +190,7 @@
 
 ---
 
+
 ## 6 – Rol del desarrollador frente al agente
 
 * Ser guía: el agente necesita instrucciones.
@@ -184,6 +199,7 @@
 * Nunca delegar QA o decisiones de arquitectura críticas al agente sin revisión.
 
 ---
+
 
 ## 7 – Buenas prácticas de iteración
 
